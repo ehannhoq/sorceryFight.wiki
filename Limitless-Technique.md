@@ -10,5 +10,5 @@
 
 ## Passive Techniques
 [Infinity](https://github.com/ehannhoq/sorceryFight/wiki/Infinity)
-[Amplified Aura](https://github.com/ehannhoq/sorceryFight/wiki/Amplified-Aura]
+[Amplified Aura](https://github.com/ehannhoq/sorceryFight/wiki/Amplified-Aura)
 [Maximum Cursed Energy Output: Amplified Aura](https://github.com/ehannhoq/sorceryFight/wiki/Maximum-Cursed-Energy-Output:-Amplified-Aura)
