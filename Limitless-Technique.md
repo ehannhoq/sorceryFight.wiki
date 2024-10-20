@@ -6,7 +6,7 @@
 [Cursed Technique Reversal: Red]
 [Hollow Technique: Purple]
 [200% Hollow Technique: Purple]
-[Domain Expansion: Unlimited Purple
+[Domain Expansion: Unlimited Void]
 
 ## Passive Techniques
 [Infinity]
