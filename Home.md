@@ -1,7 +1,7 @@
 # Welcome to the SorceryFight wiki.
 
 ## Guides
-[Limitless Technique]
+[Limitless Technique](https://github.com/ehannhoq/sorceryFight/wiki/Limitless-Technique)
 ## FAQ
 ### What is Sorcery Fight?
 Sorcery Fight is a mod for Terraria. It's heavily inspired by the anime/manga Jujutsu Kaisen by Gege Akutami, with almost everything about the mod inspired by it. It is installed using [tModLoader](https://github.com/tModLoader/tModLoader), and requires the [Calamity Mod](https://github.com/CalamityTeam) to play.
