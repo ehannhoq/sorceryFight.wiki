@@ -1,4 +1,3 @@
-## Infinity
 Infinity is the first passive technique that [Limitless](Limitless-Technique) users unlock. Infinity stops all projectiles and NPC's from hitting the player. Infinity has a base cursed energy consumption of 1 CE/s, and with each projectile/NPC it stops, the costs increases based on this formula:
 
 $$
