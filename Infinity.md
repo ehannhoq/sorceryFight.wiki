@@ -3,7 +3,7 @@ Infinity is the first passive technique that [Limitless](Limitless-Technique) us
 $$
 \text{Total CE/s} = 
 \begin{cases}
-2·\text{accumulative damage,} & \text{if accumulative damage} < 200 \\
+2·\text{accumulative damage} & \text{if accumulative damage} < 200 \\
 \frac{1}{100}(\text{accumulative damage}-100)^{2}+300 & \text{if accumulative damage} \geq 200
 \end{cases}
 $$
