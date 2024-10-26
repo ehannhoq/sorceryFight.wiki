@@ -3,9 +3,10 @@ Infinity is the first passive technique that [Limitless](Limitless-Technique) us
 $$
 \text{Total CE/s} = 
 \begin{cases}
-2·\text{accumulative damage} & \text{if accumulative damage} < 200 \\
-\frac{1}{100}(\text{accumulative damage}-100)^{2}+300 & \text{if accumulative damage} \geq 200
+0.1\text{x}^{2}⋅(1 + \frac{n}{10}), \text{ if world is in Classic Mode}\\
+0.105\text{x}^{2}⋅(1 + \frac{n}{10}), \text{ if world is in Expert/Master Mode}
 \end{cases}
+\text{where n is the number of entities in Infinity.}
 $$
 
 ### Obtaining
