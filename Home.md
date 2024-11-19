@@ -13,3 +13,7 @@ Calamity Mod also has a very well made particle system, which this mod uses.
 
 ### Will there be a version that doesn't require Calamity Mod?
 Sure, maybe once I'm satisfied with this.
+
+
+## Known Bugs (v.1.0)
+- Domain Expansions render above Moon Lord, as they both are being rendered on the same layer. Though if the domain is open before the Moon Lord is spawned, the domain will render below it.
