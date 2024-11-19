@@ -16,4 +16,4 @@ Sure, maybe once I'm satisfied with this.
 
 
 ## Known Bugs (v.1.0)
-- Domain Expansions render above Moon Lord, as they both are being rendered on the same layer. Though if the domain is open before the Moon Lord is spawned, the domain will render below it.
+- Domain Expansions render above Moon Lord, as domains are rendered on the layer above Moon Lord. I tried putting domains on the same level then manually bringing up the Moon Lord up a layer, but that messes up the layering of the Moon Lord sprites itself.
