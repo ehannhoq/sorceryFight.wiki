@@ -13,7 +13,3 @@ Calamity Mod also has a very well made particle system, which this mod uses.
 
 ### Will there be a version that doesn't require Calamity Mod?
 Sure, maybe once I'm satisfied with this.
-
-
-## Known Bugs (pre v.1.0)
-- Golem's fist requires it to travel a certain distance before its pulled back to the main body. Infinity/Unlimited Void disrupts this, causing the fist to be stuck in the air until Golem itself moves far enough way to create the distance needed.
