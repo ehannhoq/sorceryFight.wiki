@@ -15,7 +15,5 @@ Calamity Mod also has a very well made particle system, which this mod uses.
 Sure, maybe once I'm satisfied with this.
 
 
-## Known Bugs (pre v.1.0)
-- Golem does NOT like getting hit with Unlimited Void and Infinity, as anything that stops Golem's fists causes the fist to be stuck in place. On top of that, Golem's head is stunned longer by Unlimited Void to the rest of its body.
-- If timed right, when Unlimited Void freezes an npc's AI, the npc could perpetually shoot a timed projectile.
-- Domain Expansions render above tiles that are not lit up.
+## Known Bugs (pre v.1.0)Un
+- Golem's fist requires it to travel a certain distance before its pulled back to the main body. Infinity/Unlimited Void disrupts this, causing the fist to be stuck in the air until Golem itself moves far enough way to create the distance needed.
