@@ -16,7 +16,6 @@ Sure, maybe once I'm satisfied with this.
 
 
 ## Known Bugs (pre v.1.0)
-- Domain Expansions render above Moon Lord, as domains are rendered on the layer above Moon Lord. I tried putting domains on the same level then manually bringing up the Moon Lord up a layer, but that messes up the layering of the Moon Lord sprites itself.
 - Golem does NOT like getting hit with Unlimited Void and Infinity, as anything that stops Golem's fists causes the fist to be stuck in place. On top of that, Golem's head is stunned longer by Unlimited Void to the rest of its body.
 - If timed right, when Unlimited Void freezes an npc's AI, the npc could perpetually shoot a timed projectile.
 - Domain Expansions render above tiles that are not lit up.
