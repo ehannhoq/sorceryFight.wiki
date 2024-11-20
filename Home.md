@@ -13,3 +13,8 @@ Calamity Mod also has a very well made particle system, which this mod uses.
 
 ### Will there be a version that doesn't require Calamity Mod?
 Sure, maybe once I'm satisfied with this.
+
+## Known Bugs (pre v.1.0)
+None so far!
+
+## TODO (pre v.1.0)
