@@ -15,6 +15,7 @@ Calamity Mod also has a very well made particle system, which this mod uses.
 Sure, maybe once I'm satisfied with this.
 
 ## Known Bugs (pre v.1.0)
+- Domain Expansions do not work with Calamity's Boss Rush. This may be unfixable.
 - When RCT is locked, it spams the locked message when the keybind is pressed.
 
 ## TODO (pre v.1.0)
