@@ -18,7 +18,6 @@ Sure, maybe once I'm satisfied with this.
 - When RCT is locked, it spams the locked message when the keybind is pressed.
 
 ## TODO (pre v.1.0)
-- Add _Unlocking RCT_ animation
 - Rework _Your Potential_
 - Rework _Cursed Shards_
 - Test multiplayer compatibilites
