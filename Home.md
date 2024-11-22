@@ -15,7 +15,7 @@ Calamity Mod also has a very well made particle system, which this mod uses.
 Sure, maybe once I'm satisfied with this.
 
 ## Known Bugs (pre v.1.0)
-- When RCT is locked, it spams the locked message when the keybind is pressed.
+- None so far!
 
 ## TODO (pre v.1.0)
 - Rework _Your Potential_
