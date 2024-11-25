@@ -15,9 +15,8 @@ Calamity Mod also has a very well made particle system, which this mod uses.
 Sure, maybe once I'm satisfied with this.
 
 ## Known Bugs (pre v.1.0)
-- None so far!
+- With the way with how Unlimited Void works, the Moon Lord cannot lose it's eyes, as Unlimited Void forces its ai values to stay the same, but the Moon Lord's eyes depends on those values on whether its dead or not.
 
 ## TODO (pre v.1.0)
 - Rework _Your Potential_
-- Rework _Cursed Shards_
 - Test multiplayer compatibilites
