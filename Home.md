@@ -17,3 +17,4 @@ Sure, maybe once I'm satisfied with this.
 ## Known Bugs 0.1.5.1
 - Unlimited Void is unexplicably destroyed when fighting Dragonfolly.
 - Both Amplified Auras don't consume CE in Multiplayer.
+- Unlimited Void seems to despawn randomly in Multiplayer.
