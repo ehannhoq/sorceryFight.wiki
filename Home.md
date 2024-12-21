@@ -14,8 +14,6 @@ Calamity Mod also has a very well made particle system, which this mod uses.
 ### Will there be a version that doesn't require Calamity Mod?
 Sure, maybe once I'm satisfied with this.
 
-## Known Bugs (pre v.1.0)
-- With the way with how Unlimited Void works, the Moon Lord cannot lose it's eyes, as Unlimited Void forces its ai values to stay the same, but the Moon Lord's eyes depends on those values on whether its dead or not.
-
-## TODO (pre v.1.0)
-- Test multiplayer compatibilites
+## Known Bugs 0.1.5.1
+- Unlimited Void is unexplicably destroyed when fighting Dragonfolly.
+- Both Amplified Auras don't consume CE in Multiplayer.
