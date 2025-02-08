@@ -2,6 +2,7 @@
 
 ## Guides
 [Limitless Technique](https://github.com/ehannhoq/sorceryFight/wiki/Limitless-Technique)
+[Shrine Technqiue]()
 ## FAQ
 ### What is Sorcery Fight?
 Sorcery Fight is a mod for Terraria. It's heavily inspired by the anime/manga Jujutsu Kaisen by Gege Akutami, with almost everything about the mod inspired by it. It is installed using [tModLoader](https://github.com/tModLoader/tModLoader), and requires the [Calamity Mod](https://github.com/CalamityTeam) to play.
@@ -14,7 +15,5 @@ Calamity Mod also has a very well made particle system, which this mod uses.
 ### Will there be a version that doesn't require Calamity Mod?
 Sure, maybe once I'm satisfied with this.
 
-## Known Bugs 0.1.5.1
-- Unlimited Void is unexplicably destroyed when fighting Dragonfolly.
-- Both Amplified Auras don't consume CE in Multiplayer.
-- Unlimited Void seems to despawn randomly in Multiplayer.
+## Known Bugs v0.2.5
+- None so far!
